@@ -16,4 +16,4 @@ add_compile_options(-fdiagnostics-color=always)
 include($ENV{IDF_PATH}/tools/cmake/project.cmake)
 
 
-project(test_7_20_mqtt_video)
+project(distributed_env_monitor_gateway)

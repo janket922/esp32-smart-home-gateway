@@ -1,5 +1,7 @@
 # 本地 ISO-TP 集成修订
 
+此记录涉及分布式环境监测及图像采集终端中 STM32 环境感知节点到 ESP32-S3 视觉采集网关的 CAN ISO-TP 链路。[查看系统架构](../../../docs/业务架构与数据流规范.md)。
+
 来源：`espressif/esp_isotp` 0.1.1，组件仓库记录提交 `64ad65a177b5512953cbd7601283f451465804ea`。保留组件与 isotp-c 的原始许可证及版权声明。本目录通过 `main/idf_component.yml` 的 `override_path` 使用，不依赖手工修改 `managed_components`。
 
 ## 修订原因与实现

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 424" width="960" height="424" role="img" aria-labelledby="title desc">
+  <title id="title">低成本火灾风险远程监测部署示意</title>
+  <desc id="desc">STM32 和环境传感器靠近潜在风险点。OV2640 和 ESP32-S3 在相对远的位置观察该区域。CAN 连接两个节点，环境数据与 JPEG 通过 MQTT 上报，供远端人员查看。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#245b8d"/>
+    </marker>
+  </defs>
+  <rect width="960" height="424" rx="18" fill="#f5f8fb" stroke="#c5d3e0"/>
+  <g font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" fill="#172e43">
+    <rect x="24" y="22" width="340" height="258" rx="14" fill="#fff7ef" stroke="#d98a50" stroke-dasharray="6 4"/>
+    <rect x="596" y="22" width="340" height="258" rx="14" fill="#eaf6f5" stroke="#5c9e94" stroke-dasharray="6 4"/>
+    <g font-size="21" font-weight="700">
+      <text x="48" y="58" fill="#8a4118">近风险区域</text>
+      <text x="620" y="58" fill="#195f56">相对远离热源的观察位置</text>
+    </g>
+
+    <path d="M624 111 100 79v70z" fill="#c48239" fill-opacity=".10" stroke="#ac6b25" stroke-dasharray="5 5"/>
+    <text x="466" y="88" fill="#805121" font-size="16" text-anchor="middle">相机视野</text>
+    <path d="M79 141c-13 0-23-8-23-20 0-9 6-15 13-22-1 8 2 11 6 11 6-6 10-14 8-24 12 10 22 22 22 34 0 12-10 21-26 21z" fill="#c95e26"/>
+    <text x="125" y="125" font-size="19" font-weight="700">潜在风险点</text>
+    <text x="48" y="175" font-size="16">AHT20 温湿度 · BH1750 光照度</text>
+    <path d="M194 184v16m572-56v56" fill="none" stroke="#6b879e" stroke-width="2"/>
+
+    <rect x="624" y="82" width="284" height="62" rx="8" fill="#fff" stroke="#7eaca5"/>
+    <path d="M646 102h29v21h-29z M675 109l10-5v17l-10-5z" fill="none" stroke="#195f56" stroke-width="2" stroke-linejoin="round"/>
+    <text x="702" y="120" font-size="20" font-weight="700">OV2640 摄像头</text>
+    <text x="778" y="175" font-size="16">现场 JPEG 图像</text>
+
+    <g fill="#fff" stroke="#92aec5">
+      <rect x="48" y="200" width="292" height="56" rx="8"/>
+      <rect x="620" y="200" width="292" height="56" rx="8"/>
+      <rect x="140" y="338" width="260" height="62" rx="8"/>
+      <rect x="580" y="338" width="332" height="62" rx="8"/>
+    </g>
+    <g font-size="19" font-weight="700" text-anchor="middle">
+      <text x="194" y="234">STM32 环境感知节点</text>
+      <text x="766" y="234">ESP32-S3 视觉采集网关</text>
+      <text x="270" y="365">MQTT 云端</text>
+      <text x="746" y="365">远端人工查看与研判</text>
+    </g>
+    <g stroke="#245b8d" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
+      <path d="M340 228h276"/>
+      <path d="M766 256v50H270v28"/>
+      <path d="M400 369h176"/>
+    </g>
+    <g font-size="16" text-anchor="middle">
+      <text x="480" y="216" fill="#245b8d">有线 CAN · 环境数据</text>
+      <text x="517" y="296" fill="#245b8d">Wi-Fi / MQTT 上报</text>
+      <text x="270" y="386" fill="#425e74">环境数据与现场图像</text>
+      <text x="746" y="386" fill="#425e74">查看环境读数与还原后的 JPEG</text>
+    </g>
+  </g>
+</svg>

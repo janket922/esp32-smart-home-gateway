@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 468" width="960" height="468" role="img" aria-labelledby="title desc">
+  <title id="title">分布式系统架构设计</title>
+  <desc id="desc">STM32 采集温湿度和光照，经 CAN ISO-TP 进入 ESP32-S3 的环境数据队列。OV2640 的 DVP JPEG 经 V4L2 和 PSRAM 帧池进入图像上传任务。两路任务分别封装发布，经 Wi-Fi 和 MQTT 进入云端，供远端查看。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#245b8d"/>
+    </marker>
+  </defs>
+  <rect width="960" height="468" rx="18" fill="#f5f8fb" stroke="#c5d3e0"/>
+  <g font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" fill="#172e43">
+    <rect x="24" y="24" width="222" height="170" rx="14" fill="#fff7ef" stroke="#d98a50"/>
+    <rect x="24" y="213" width="222" height="109" rx="14" fill="#eaf6f5" stroke="#5c9e94"/>
+    <rect x="387" y="24" width="549" height="298" rx="14" fill="#eaf1f8" stroke="#92aec5"/>
+    <g font-size="21" font-weight="700">
+      <text x="43" y="58" font-size="19" fill="#8a4118">STM32 环境感知节点</text>
+      <text x="45" y="255" fill="#195f56">OV2640 摄像头</text>
+      <text x="411" y="58" fill="#244f75">ESP32-S3 视觉采集网关</text>
+    </g>
+    <g font-size="16" fill="#425e74">
+      <text x="45" y="88">I²C 采样</text>
+      <text x="45" y="118">AHT20 温度 / 湿度</text>
+      <text x="45" y="143">BH1750 光照度</text>
+      <text x="45" y="284">输出现场 JPEG</text>
+    </g>
+
+    <g fill="#fff" stroke="#92aec5">
+      <rect x="407" y="78" width="238" height="83" rx="8"/>
+      <rect x="676" y="78" width="238" height="83" rx="8"/>
+      <rect x="407" y="179" width="238" height="83" rx="8"/>
+      <rect x="676" y="179" width="238" height="83" rx="8"/>
+      <rect x="204" y="370" width="240" height="70" rx="8"/>
+      <rect x="614" y="370" width="300" height="70" rx="8"/>
+    </g>
+    <rect x="676" y="278" width="238" height="30" rx="6" fill="#245b8d"/>
+    <g font-size="18" font-weight="700" text-anchor="middle">
+      <text x="526" y="111">TWAI / ISO-TP 接收</text>
+      <text x="795" y="111">环境数据上传任务</text>
+      <text x="526" y="212">V4L2 取帧 / PSRAM 帧池</text>
+      <text x="795" y="212">JPEG 图像上传任务</text>
+      <text x="324" y="400">百度智能云 IoT</text>
+      <text x="764" y="400">远端查看</text>
+    </g>
+    <g font-size="16" text-anchor="middle" fill="#425e74">
+      <text x="526" y="136">完整样本按值入队</text>
+      <text x="795" y="136">环境数据 JSON</text>
+      <text x="526" y="237">双队列传递帧指针</text>
+      <text x="795" y="237">图像 Base64 JSON</text>
+      <text x="795" y="299" fill="#fff">MQTT 发布服务</text>
+      <text x="324" y="424">承载两路 MQTT 主题</text>
+      <text x="764" y="424">环境读数 · PC 订阅还原图像</text>
+    </g>
+
+    <g stroke="#245b8d" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
+      <path d="M246 124h157"/>
+      <path d="M246 269h73v-45h84"/>
+      <path d="M645 120h27"/>
+      <path d="M645 220h27"/>
+      <path d="M914 120h12v173h-8"/>
+      <path d="M795 262v12"/>
+      <path d="M795 308v38H324v20"/>
+      <path d="M444 405h166"/>
+    </g>
+    <g font-size="16" text-anchor="middle" fill="#245b8d">
+      <text x="315" y="110">CAN / ISO-TP</text>
+      <text x="302" y="253">DVP</text>
+      <text x="553" y="337">Wi-Fi / MQTT</text>
+      <text x="529" y="394">数据查看 / 订阅</text>
+    </g>
+  </g>
+</svg>
